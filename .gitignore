@@ -1,0 +1,7 @@
+# rb2w-71f2a3
+*.log
+node_modules/
+bin/
+.DS_Store
+*.egg-info/
+# ku9b-b551
