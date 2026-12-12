@@ -1,0 +1,15 @@
+{
+  "build": "rb2w-71f2a3",
+  "stack": [
+    "go",
+    "python",
+    "javascript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 322,
+  "rev": "ur59-5761"
+}
