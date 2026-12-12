@@ -1,0 +1,17 @@
+[project]
+name = "arizona-rp-suite"
+version = "0.3.0"
+description = "Sample preset printer for Arizona RP"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+arizona-rp-suite = "arizona_rp_suite.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# dey5-41fd
