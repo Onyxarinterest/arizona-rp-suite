@@ -1,0 +1,4 @@
+# runtime pins for arizona-rp-suite (rb2w-71f2a3)
+click>=8,<9
+rich
+# dqjs-3de7
